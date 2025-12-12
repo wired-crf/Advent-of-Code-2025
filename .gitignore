@@ -1,0 +1,11 @@
+#Ignore all build system files (also includes subfolders)
+CMakeLists.txt
+CMakePresets.json
+#Ignore all compiled files and folders
+build/
+#for a more robust approach, we specifically mention the following:
+*.o
+*.out
+
+#Ignore all editor settings
+.vscode/
